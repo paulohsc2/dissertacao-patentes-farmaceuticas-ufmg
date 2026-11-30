@@ -1,0 +1,97 @@
+tem_us (todas as familias): 1.0
+
+Tipo da publicacao-ancora x faixa (n):
+faixa_familia     1  10+   2-4   5-9
+anc                                 
+EP-A1             0   16    66    66
+EP-A2             0    5    27    27
+US-A1          1522    2   237    25
+WO-A1           477  919  1381  1253
+WO-A2           335  367   617   558
+
+Mediana e media de LNP por tipo de ancora x faixa:
+              median                mean                 
+faixa_familia      1  10+  2-4  5-9    1   10+  2-4   5-9
+anc                                                      
+EP-A1            NaN  2.0  3.0  2.0  NaN   4.6  8.6   4.3
+EP-A2            NaN  0.0  0.0  0.0  NaN  16.8  8.3   3.9
+US-A1            0.0  1.0  0.0  0.0  0.8   1.0  0.8   0.6
+WO-A1            2.0  4.0  3.0  3.0  6.4  13.3  9.8  11.8
+WO-A2            0.0  1.0  0.0  1.0  1.4   9.6  6.8  10.2
+
+Fracao com LNP = 0 por tipo de ancora:
+anc
+EP-A1    0.304
+EP-A2    0.610
+US-A1    0.753
+WO-A1    0.191
+WO-A2    0.560
+Name: n_cit_npl, dtype: float64
+
+==========================================================================================
+(a) Vies da ancora
+Spearman, todas: rho=0.336 p=1.9e-207 n=7900
+Spearman, ancora WO-A1: rho=0.127 p=5e-16 n=4030
+Spearman, ancora WO (A1+A2): rho=0.160 p=5.1e-35 n=5907
+Spearman, ancora US-A1: rho=0.019 p=0.41 n=1786
+NB original [n=7900]:
+   log2_pal1 1.010 (0.994-1.027) p=0.207
+   log2_npl1 1.126 (1.113-1.140) p=9.11e-83
+   T.academico] 0.533 (0.496-0.574) p=2.04e-63
+NB + dummies de tipo da ancora [n=7900]:
+   log2_pal1 1.006 (0.991-1.021) p=0.424
+   log2_npl1 1.063 (1.050-1.075) p=6.57e-24
+   T.academico] 0.617 (0.577-0.660) p=5.78e-45
+   T.EP-A1] 0.854 (0.771-0.947) p=0.0027
+   T.EP-A2] 0.947 (0.816-1.100) p=0.477
+   T.US-A1] 0.258 (0.244-0.274) p=0
+   T.WO-A2] 0.996 (0.948-1.048) p=0.891
+NB so ancora WO-A1 [n=4030]:
+   log2_pal1 1.001 (0.982-1.020) p=0.94
+   log2_npl1 1.058 (1.042-1.074) p=1.6e-13
+   T.academico] 0.529 (0.483-0.579) p=3.4e-43
+NB so ancora WO [n=5907]:
+   log2_pal1 1.007 (0.991-1.023) p=0.418
+   log2_npl1 1.067 (1.054-1.080) p=7.05e-26
+   T.academico] 0.550 (0.506-0.598) p=1.03e-44
+
+==========================================================================================
+(b) Condicionamento aos EUA no logistico
+Composicao J=1: {'US': 1522, 'US WO': 812}
+Proporcao estendida por pais do titular:
+                              mean  size
+pais2                                   
+EUA                          0.593  3543
+Europa                       0.926  1896
+Japão                        0.954   690
+Outros grandes depositantes  0.844   978
+Outros ou não informado      0.285   793
+Logit original (anos<=2000 agrupados) [n=7900]:
+   log2_pal1 1.072 (1.019-1.129) p=0.00731
+   log2_npl1 1.808 (1.709-1.913) p=5.98e-95
+   T.academico] 0.286 (0.232-0.352) p=1.01e-31
+Logit so titulares dos EUA [n=3543]:
+   log2_pal1 1.119 (1.044-1.200) p=0.00141
+   log2_npl1 1.782 (1.664-1.908) p=4.63e-61
+   T.academico] 0.148 (0.112-0.196) p=5.19e-41
+Logit sem pais do titular [n=7900]:
+   log2_pal1 1.063 (1.015-1.114) p=0.0104
+   log2_npl1 1.929 (1.826-2.039) p=1.6e-120
+   T.academico] 0.232 (0.190-0.284) p=4.22e-46
+   pseudo-R2 0.233
+NB so titulares dos EUA [n=3543]:
+   log2_pal1 1.024 (0.996-1.052) p=0.0911
+   log2_npl1 1.163 (1.141-1.184) p=4.31e-57
+   T.academico] 0.458 (0.409-0.512) p=4.89e-42
+
+==========================================================================================
+(c) Complementos
+Spearman palavras_reiv1: todas 0.071 | WO-A1 0.061 (IC95% 0.030-0.092)
+Spearman n_reivindicacoes: todas -0.003 | WO-A1 0.025 (IC95% -0.005-0.056)
+Spearman n_independentes: todas -0.084 | WO-A1 -0.080 (IC95% -0.110--0.049)
+Spearman n_cit_npl: todas 0.336 | WO-A1 0.127 (IC95% 0.097-0.158)
+Logit so ancora WO-A1 [n=4030]:
+   log2_pal1 1.100 (1.004-1.205) p=0.0398
+   log2_npl1 1.381 (1.272-1.499) p=1.08e-14
+   T.academico] 0.179 (0.129-0.248) p=4.96e-25
+Medianas LNP por faixa, WO-A1: {'1': 2.0, '10+': 4.0, '2-4': 3.0, '5-9': 3.0}
