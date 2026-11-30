@@ -1,0 +1,30 @@
+====================================================================================================
+1. Binomial negativa: erros-padrao robustos (HC1) x agrupados por titular
+HC1 (original) [n=7900]: palavras 1a reiv. 1.010 (0.994-1.027) p=0.207 | n. reivindicacoes 1.034 (1.008-1.060) p=0.0102 | LNP+1 1.126 (1.113-1.140) p=9.11e-83 | titular academico 0.533 (0.496-0.574) p=2.04e-63
+cluster titular (4475 titulares) [n=7900]: palavras 1a reiv. 1.010 (0.993-1.028) p=0.237 | n. reivindicacoes 1.034 (1.003-1.065) p=0.0302 | LNP+1 1.126 (1.110-1.143) p=1.44e-55 | titular academico 0.533 (0.488-0.582) p=1.57e-44
+====================================================================================================
+2. Regressao logistica (estendida ao exterior): separacao
+anos com desfecho constante (quase-separacao): {1997: {0: 0, 1: 7}, 1999: {0: 0, 1: 10}}
+maiores coeficientes de ano (BFGS): {'C(ano)[T.2011]': 1.71, 'C(ano)[T.1997]': 5.94, 'C(ano)[T.1999]': 6.73}
+Newton com anos <=2000 agrupados: convergiu = True
+   BFGS original [n=7900]: palavras 1a reiv. 1.072 (1.018-1.128) p=0.00805 | n. reivindicacoes 1.006 (0.933-1.085) p=0.869 | LNP+1 1.809 (1.710-1.914) p=5.37e-95 | titular academico 0.286 (0.232-0.352) p=1.22e-31
+   Newton, anos agrupados [n=7900]: palavras 1a reiv. 1.072 (1.019-1.129) p=0.00731 | n. reivindicacoes 1.005 (0.932-1.084) p=0.895 | LNP+1 1.808 (1.709-1.913) p=5.98e-95 | titular academico 0.286 (0.232-0.352) p=1.01e-31
+====================================================================================================
+3. Binomial negativa truncada em zero (n_escritorios >= 1)
+minimo de escritorios: 1
+truncada em zero [n=7900]: palavras 1a reiv. 1.012 (0.991-1.033) p=0.273 | n. reivindicacoes 1.046 (1.010-1.083) p=0.0124 | LNP+1 1.181 (1.162-1.201) p=1.36e-87 | titular academico 0.410 (0.366-0.460) p=5.33e-52
+====================================================================================================
+4. Sem as famílias com prioridade anterior a 2001
+familias excluidas: 58
+   Spearman tamanho x n_cit_npl: todas 0.336 | sem pre-2001 0.336
+   Spearman tamanho x palavras_reiv1: todas 0.071 | sem pre-2001 0.071
+   Spearman tamanho x n_reivindicacoes: todas -0.003 | sem pre-2001 -0.004
+   NB sem pre-2001 [n=7842]: palavras 1a reiv. 1.011 (0.995-1.027) p=0.193 | n. reivindicacoes 1.033 (1.007-1.060) p=0.0125 | LNP+1 1.126 (1.112-1.140) p=2.35e-81 | titular academico 0.530 (0.493-0.571) p=4.33e-64
+   Logit (Newton) sem pre-2001 [n=7842]: palavras 1a reiv. 1.070 (1.016-1.126) p=0.0101 | n. reivindicacoes 1.009 (0.936-1.089) p=0.807 | LNP+1 1.809 (1.709-1.913) p=2.39e-94 | titular academico 0.282 (0.228-0.347) p=3.72e-32
+====================================================================================================
+5. Validacao ampliada: bootstrap por titular (conjuntos do mesmo titular reamostrados juntos)
+   RC por duplicacao: 1.473 (IC bootstrap por titular 1.328-1.614)
+   AUC pareada: 0.693 (IC bootstrap por titular 0.660-0.724)
+   sensibilidade IP5>=3: 0.755 (IC bootstrap por titular 0.717-0.786)
+   especificidade IP5>=3: 0.322 (IC bootstrap por titular 0.286-0.362)
+   titulares: 461; replicacoes: 500; semente 2026

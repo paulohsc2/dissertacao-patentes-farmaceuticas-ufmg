@@ -1,0 +1,61 @@
+acerto 0.77 77
+tipo_reiv1            biologico  composicao  composto  diagnostico  dispositivo_material  forma_solida_sal  metodo_outro  outro  processo  uso_medico  All
+tipo_manual                                                                                                                                               
+biologico                    12           0         0            0                     0                 0             0      4         0           1   17
+composicao                    1          23         0            0                     1                 1             0      1         0           0   27
+composto                      0           0         6            0                     0                 0             0      0         0           0    6
+diagnostico                   0           1         0            3                     0                 0             1      0         1           0    6
+dispositivo_material          0           0         0            0                     7                 0             0      1         0           0    8
+forma_solida_sal              0           0         0            0                     0                 0             0      1         0           0    1
+metodo_outro                  0           0         0            1                     0                 0             2      0         2           4    9
+processo                      0           0         0            0                     0                 0             1      0         8           0    9
+uso_medico                    0           0         0            0                     0                 0             1      0         0          16   17
+All                          13          24         6            4                     8                 1             5      7        11          21  100
+   family_id            tipo_reiv1           tipo_manual
+4   51992238          metodo_outro            uso_medico
+6   54935908                 outro             biologico
+7   41063468  dispositivo_material            composicao
+9   37890512              processo          metodo_outro
+12  29587206                 outro            composicao
+13  27805715            uso_medico             biologico
+21  19709067                 outro             biologico
+29  45973332            uso_medico          metodo_outro
+30  36099389                 outro             biologico
+40  53774430          metodo_outro           diagnostico
+42  32114928            composicao           diagnostico
+43  38625640           diagnostico          metodo_outro
+45  52469909            uso_medico          metodo_outro
+49  43922090             biologico            composicao
+52  34083306              processo          metodo_outro
+72  61562192          metodo_outro              processo
+73  45890136            uso_medico          metodo_outro
+80  52778982              processo           diagnostico
+90  38794651                 outro             biologico
+91  27502150                 outro      forma_solida_sal
+92  29997367            uso_medico          metodo_outro
+98  31992780                 outro  dispositivo_material
+99  48626451      forma_solida_sal            composicao
+sensibilidade por tipo
+ tipo_manual
+biologico               0.71
+composicao              0.85
+composto                1.00
+diagnostico             0.50
+dispositivo_material    0.88
+forma_solida_sal        0.00
+metodo_outro            0.22
+processo                0.89
+uso_medico              0.94
+precisao por tipo
+ tipo_reiv1
+biologico               0.92
+composicao              0.96
+composto                1.00
+diagnostico             0.75
+dispositivo_material    0.88
+forma_solida_sal        0.00
+metodo_outro            0.40
+outro                   0.00
+processo                0.73
+uso_medico              0.76
+kappa 0.73
