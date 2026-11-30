@@ -1,0 +1,28 @@
+{
+  "projeto_gcp": "(omitido)",
+  "prioridade_inicio": 20010101,
+  "prioridade_fim": 20161231,
+  "campo": "farmaceutico_biotecnologia",
+  "cpc_excluir": "^A61K8/",
+  "escritorios_populacao": [
+    "WO",
+    "EP",
+    "US"
+  ],
+  "amostra_n": 10000,
+  "semente": 2026,
+  "titular_regex": null,
+  "arquivo_referencias": "referencias.csv",
+  "incluir_descricao": false,
+  "incluir_citacoes_futuras": true,
+  "janela_citacoes_anos": 5,
+  "limite_gb_por_consulta": 900,
+  "limite_gb_total": 950,
+  "pasta_saida": "saida_coleta_v2",
+  "cpc_incluir": "^(A61K|C07G|C07K|C12M|C12N|C12P|C12Q|C12R|C12S)",
+  "data_coleta": "2026-11-03T22:44:58",
+  "gb_processados": 209.2,
+  "n_referencias": 0,
+  "n_populacao": 344099,
+  "fonte": "Google Patents Public Data (BigQuery)"
+}
