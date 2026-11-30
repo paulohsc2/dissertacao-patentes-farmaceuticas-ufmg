@@ -1,0 +1,12 @@
+Todos: conj 823 casos 823 ctrl 1856 tit 461 | med esc 16.0 vs 9.0 | med ip5 5.0 vs 4.0 | caso>ctrl 0.654 empate 0.057 | sens 0.755 [0.724;0.783] esp 0.322 [0.301;0.344] | OR 1.473 [1.376;1.577] | AUC 0.693 | wilcoxon p 3.06e-45
+Primarias: conj 246 casos 246 ctrl 576 tit 156 | med esc 26.0 vs 10.0 | med ip5 5.0 vs 4.0 | caso>ctrl 0.809 empate 0.041 | sens 0.874 [0.827;0.910] esp 0.269 [0.234;0.307] | OR 2.840 [2.273;3.550] | AUC 0.824 | wilcoxon p 8.02e-31
+Secundarias: conj 577 casos 577 ctrl 1280 tit 363 | med esc 13.0 vs 8.0 | med ip5 4.0 vs 3.0 | caso>ctrl 0.588 empate 0.064 | sens 0.704 [0.665;0.739] esp 0.346 [0.321;0.373] | OR 1.279 [1.188;1.376] | AUC 0.635 | wilcoxon p 3.77e-17
+2001-2010: conj 505 casos 505 ctrl 1087 tit 338 | med esc 17.0 vs 8.0 | med ip5 5.0 vs 3.0 | caso>ctrl 0.650 empate 0.055 | sens 0.756 [0.717;0.792] esp 0.337 [0.309;0.365] | OR 1.493 [1.368;1.629] | AUC 0.707 | wilcoxon p 4.71e-32
+coorte originadoras 17939 prev 0.104 sens 0.716 esp 0.328 VPP 0.111 VPN 0.909
+ip5       1      2      3     4      5
+case                                  
+0     0.220  0.102  0.163  0.11  0.405
+1     0.187  0.058  0.095  0.13  0.530
+ctrl per set {3: 450, 1: 240, 2: 133}
+anos casos 2001 2016
+top titulares {'NOVARTIS AG': 19, 'ABBVIE INC': 15, 'GILEAD SCIENCES INC': 14, 'PFIZER': 13, 'ALLERGAN INC': 13, 'VERTEX PHARMA': 13, 'ALNYLAM PHARMACEUTICALS INC': 12, 'MERCK SHARP & DOHME': 11}
